@@ -2,6 +2,8 @@
 
 World Bank development indicators in **PostgreSQL**, a **Streamlit** dashboard, and a machine-learning study run in **Jupyter notebooks**.
 
+[Open the live GDIE Streamlit app](https://gdie-global-development-indicators-explorer.streamlit.app/life_expectancy).
+
 ## Local setup
 
 Use Python 3.11 or newer and a running PostgreSQL server with an empty `gdie`
